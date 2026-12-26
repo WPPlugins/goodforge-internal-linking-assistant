@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<ruleset name="GoodForge">
+	<description>Shared coding standard for GoodForge WordPress plugins (ADR 0016). Consumers set the text domain and prefixes.</description>
+
+	<arg name="extensions" value="php"/>
+	<arg name="colors"/>
+	<arg value="sp"/>
+
+	<!-- PHP 8.1 is the minimum. PHPCompatibility flags syntax and functions newer than that. -->
+	<config name="testVersion" value="8.1-"/>
+	<config name="minimum_wp_version" value="7.0"/>
+
+	<rule ref="WordPress-Extra"/>
+	<rule ref="WordPress-Docs"/>
+	<rule ref="PHPCompatibilityWP"/>
+
+	<!-- PSR-4 file names (ClassName.php) instead of class-*.php. -->
+	<rule ref="WordPress.Files.FileName">
+		<exclude name="WordPress.Files.FileName.NotHyphenatedLowercase"/>
+		<exclude name="WordPress.Files.FileName.InvalidClassFileName"/>
+	</rule>
+
+	<!-- Short array syntax. -->
+	<rule ref="Universal.Arrays.DisallowShortArraySyntax">
+		<exclude name="Universal.Arrays.DisallowShortArraySyntax.Found"/>
+	</rule>
+	<rule ref="Generic.Arrays.DisallowLongArraySyntax"/>
+
+	<!-- PHPDoc uses PHPStan generics (list<string>, class-string<T>), which this sniff misreads.
+	     PHPStan level 8 validates PHPDoc types against native types instead. -->
+	<rule ref="Squiz.Commenting.FunctionComment">
+		<exclude name="Squiz.Commenting.FunctionComment.IncorrectTypeHint"/>
+	</rule>
+	<rule ref="Squiz.Commenting.LongConditionClosingComment">
+		<exclude name="Squiz.Commenting.LongConditionClosingComment.Missing"/>
+	</rule>
+
+	<!-- Every PHP file declares strict types. -->
+	<rule ref="Generic.PHP.RequireStrictTypes"/>
+
+	<!-- Consumers set WordPress.NamingConventions.PrefixAllGlobals to "goodforge" plus their
+	     namespace, which also rules out the Gravity Forms "gf_" prefix. -->
+</ruleset>

@@ -1,0 +1,23 @@
+// Suggestions sidebar. Layout only; colors come from WordPress (ADR 0008).
+
+.goodforge-ila-suggestions {
+	margin: 12px 0 0;
+	padding: 0;
+	list-style: none;
+}
+
+.goodforge-ila-suggestions__item {
+	margin: 0 0 16px;
+	padding: 0 0 12px;
+	border-bottom: 1px solid #e0e0e0;
+
+	p {
+		margin: 4px 0;
+		color: #757575;
+		font-size: 12px;
+	}
+}
+
+.goodforge-ila-suggestions__refresh {
+	margin-bottom: 4px;
+}

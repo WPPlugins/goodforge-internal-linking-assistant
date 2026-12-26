@@ -1,0 +1,129 @@
+{
+    "packages": [
+        {
+            "name": "goodforge/foundation",
+            "version": "v0.4.1",
+            "version_normalized": "0.4.1.0",
+            "source": {
+                "type": "git",
+                "url": "git@github.com:goodforge/foundation.git",
+                "reference": "646d786a590516574483a53450ca97db38567ce9"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/goodforge/foundation/zipball/646d786a590516574483a53450ca97db38567ce9",
+                "reference": "646d786a590516574483a53450ca97db38567ce9",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=8.1"
+            },
+            "require-dev": {
+                "brain/monkey": "^2.8",
+                "dealerdirect/phpcodesniffer-composer-installer": "^1.2",
+                "php-stubs/woocommerce-stubs": "^11.3",
+                "phpcompatibility/php-compatibility": "^10.0@alpha",
+                "phpcompatibility/phpcompatibility-paragonie": "^2.0@alpha",
+                "phpcompatibility/phpcompatibility-wp": "^3.0@alpha",
+                "phpstan/phpstan": "^2.4",
+                "phpunit/phpunit": "^10.5",
+                "szepeviktor/phpstan-wordpress": "^2.0",
+                "wp-coding-standards/wpcs": "^3.4"
+            },
+            "time": "2026-12-12T14:51:26+00:00",
+            "type": "library",
+            "installation-source": "dist",
+            "autoload": {
+                "psr-4": {
+                    "GoodForge\\Foundation\\": "src/"
+                }
+            },
+            "autoload-dev": {
+                "psr-4": {
+                    "GoodForge\\Foundation\\Tests\\": "tests/"
+                }
+            },
+            "scripts": {
+                "lint": [
+                    "phpcs"
+                ],
+                "lint:fix": [
+                    "phpcbf"
+                ],
+                "analyse": [
+                    "phpstan analyse --memory-limit=1G"
+                ],
+                "test": [
+                    "phpunit"
+                ]
+            },
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "GoodForge"
+                }
+            ],
+            "description": "Shared bootstrap, service container, settings, admin shell and QA configuration for GoodForge WordPress plugins.",
+            "support": {
+                "source": "https://github.com/goodforge/foundation/tree/v0.4.1",
+                "issues": "https://github.com/goodforge/foundation/issues"
+            },
+            "install-path": "../goodforge/foundation"
+        },
+        {
+            "name": "woocommerce/action-scheduler",
+            "version": "4.2.0",
+            "version_normalized": "4.2.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/woocommerce/action-scheduler.git",
+                "reference": "9e2c6b02e89652bade4445ea2ca5fb12e0fa7242"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/woocommerce/action-scheduler/zipball/9e2c6b02e89652bade4445ea2ca5fb12e0fa7242",
+                "reference": "9e2c6b02e89652bade4445ea2ca5fb12e0fa7242",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.2"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^8.5",
+                "sirbrillig/phpcs-changed": "^2.11",
+                "woocommerce/woocommerce-sniffs": "^1.0.1",
+                "wp-cli/wp-cli": "~2.5.0",
+                "yoast/phpunit-polyfills": "^2.0"
+            },
+            "time": "2026-09-16T21:40:40+00:00",
+            "published-time": "2026-09-16T21:53:56+00:00",
+            "type": "wordpress-plugin",
+            "extra": {
+                "scripts-description": {
+                    "lint": "Run phpcs against PHP files with unstaged changes",
+                    "test": "Run unit tests",
+                    "phpcs": "Analyze code against the WordPress coding standards with PHP_CodeSniffer",
+                    "phpcbf": "Fix coding standards warnings/errors automatically with PHP Code Beautifier",
+                    "lint-branch": "Run phpcs against PHP files changed on the current branch compared to its base branch",
+                    "lint-staged": "Run phpcs against PHP files with staged changes"
+                }
+            },
+            "installation-source": "dist",
+            "notification-url": "https://packagist.org/downloads/",
+            "license": [
+                "GPL-3.0-or-later"
+            ],
+            "description": "Action Scheduler for WordPress and WooCommerce",
+            "homepage": "https://actionscheduler.org/",
+            "support": {
+                "issues": "https://github.com/woocommerce/action-scheduler/issues",
+                "source": "https://github.com/woocommerce/action-scheduler/tree/4.2.0"
+            },
+            "install-path": "../woocommerce/action-scheduler"
+        }
+    ],
+    "dev": false,
+    "dev-package-names": []
+}

@@ -1,0 +1,38 @@
+// Plugin styles inside the Link Health page. Layout only; colors come from WordPress (ADR 0008).
+
+.goodforge-ila-progress {
+	display: block;
+	width: 100%;
+	max-width: 480px;
+	height: 8px;
+	margin: 0 0 8px;
+	accent-color: var(--wp-admin-theme-color, #3858e9);
+}
+
+.goodforge-ila-orphans,
+.goodforge-ila-links {
+	margin: 8px 0 12px;
+}
+
+.goodforge-ila-pages {
+	align-items: center;
+}
+
+.goodforge-ila-links__note {
+	display: block;
+	color: #757575;
+	font-size: 12px;
+}
+
+.goodforge-ila-health {
+	margin-top: 16px;
+}
+
+.goodforge-ila-health__facts {
+	margin: 12px 0;
+
+	th {
+		width: 30%;
+		font-weight: 600;
+	}
+}

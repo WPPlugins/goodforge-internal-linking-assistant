@@ -1,0 +1,41 @@
+<?php return array(
+    'root' => array(
+        'name' => 'goodforge/internal-linking-assistant',
+        'pretty_version' => '1.0.0+no-version-set',
+        'version' => '1.0.0.0',
+        'reference' => null,
+        'type' => 'wordpress-plugin',
+        'install_path' => __DIR__ . '/../../',
+        'aliases' => array(),
+        'dev' => false,
+    ),
+    'versions' => array(
+        'goodforge/foundation' => array(
+            'pretty_version' => 'v0.4.1',
+            'version' => '0.4.1.0',
+            'reference' => '646d786a590516574483a53450ca97db38567ce9',
+            'type' => 'library',
+            'install_path' => __DIR__ . '/../goodforge/foundation',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'goodforge/internal-linking-assistant' => array(
+            'pretty_version' => '1.0.0+no-version-set',
+            'version' => '1.0.0.0',
+            'reference' => null,
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../../',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+        'woocommerce/action-scheduler' => array(
+            'pretty_version' => '4.2.0',
+            'version' => '4.2.0.0',
+            'reference' => '9e2c6b02e89652bade4445ea2ca5fb12e0fa7242',
+            'type' => 'wordpress-plugin',
+            'install_path' => __DIR__ . '/../woocommerce/action-scheduler',
+            'aliases' => array(),
+            'dev_requirement' => false,
+        ),
+    ),
+);
