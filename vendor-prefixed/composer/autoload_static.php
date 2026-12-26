@@ -4,7 +4,7 @@
 
 namespace GoodForge\InternalLinking\Vendor\Composer\Autoload;
 
-class ComposerStaticInit0a0c955eff6aa373d46751fe695484d0
+class ComposerStaticInit8402847d229108f762aefe65e9593104
 {
     public static $prefixLengthsPsr4 = array (
         'G' =>
@@ -67,9 +67,9 @@ class ComposerStaticInit0a0c955eff6aa373d46751fe695484d0
     public static function getInitializer(ClassLoader $loader)
     {
         return \Closure::bind(function () use ($loader) {
-            $loader->prefixLengthsPsr4 = ComposerStaticInit0a0c955eff6aa373d46751fe695484d0::$prefixLengthsPsr4;
-            $loader->prefixDirsPsr4 = ComposerStaticInit0a0c955eff6aa373d46751fe695484d0::$prefixDirsPsr4;
-            $loader->classMap = ComposerStaticInit0a0c955eff6aa373d46751fe695484d0::$classMap;
+            $loader->prefixLengthsPsr4 = ComposerStaticInit8402847d229108f762aefe65e9593104::$prefixLengthsPsr4;
+            $loader->prefixDirsPsr4 = ComposerStaticInit8402847d229108f762aefe65e9593104::$prefixDirsPsr4;
+            $loader->classMap = ComposerStaticInit8402847d229108f762aefe65e9593104::$classMap;
 
         }, null, ClassLoader::class);
     }

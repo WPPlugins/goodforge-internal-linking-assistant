@@ -3,7 +3,7 @@
  * Plugin Name:       GoodForge Internal Linking Assistant
  * Plugin URI:        https://plugins.aj-ua.com/internal-linking-assistant/
  * Description:       Internal link suggestions from your own content as you write, plus orphan pages and every internal link, from an index built in minutes.
- * Version:           1.0.0
+ * Version:           1.0.1
  * Requires at least: 7.0
  * Requires PHP:      8.1
  * Author:            GoodForge
@@ -25,7 +25,7 @@ declare(strict_types=1);
 defined( 'ABSPATH' ) || exit;
 
 define( 'GOODFORGE_ILA_FILE', __FILE__ );
-define( 'GOODFORGE_ILA_VERSION', '1.0.0' );
+define( 'GOODFORGE_ILA_VERSION', '1.0.1' );
 
 if ( version_compare( PHP_VERSION, '8.1', '<' ) ) {
 	/**

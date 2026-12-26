@@ -4,7 +4,7 @@ Tags: internal links, link suggestions, orphan pages, internal linking, seo
 Requires at least: 7.0
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -115,6 +115,11 @@ Published posts and pages. Developers can add other post types with the `goodfor
 
 == Changelog ==
 
+= 1.0.1 =
+* Developer API 0.3.0 for add-ons: `link_sources()`, `broken_targets()`, `broken_links()`, `address_key()` and `reindex()`.
+* New `goodforge_ila_indexable` filter to leave single posts out of the index.
+* No change to the editor sidebar, the reports or the index for site owners.
+
 = 1.0.0 =
 * First public release.
 * Link suggestions in the block editor's "Internal links" sidebar: the 10 best matches for the post you're editing, with matched phrases and proposed link words from your own text.
@@ -125,3 +130,8 @@ Published posts and pages. Developers can add other post types with the `goodfor
 * Links list: every internal link on the site, searchable, with a filter for links to pages that don't exist.
 * "Linked from" and "Links out" columns in the Posts and Pages lists.
 * Index health card under Tools > Link Health and in Tools > Site Health > Info.
+
+== Upgrade Notice ==
+
+= 1.0.1 =
+Adds the developer API that add-ons use. Nothing changes for site owners.
